@@ -1,0 +1,51 @@
+body{
+text-align: center;
+align-items: center;
+margin-top: 100px;
+margin-left: 280px;
+background-color: blue;
+}
+
+
+form{
+display: flex;
+align-items: center;
+flex-direction: column;
+border: 2px solid black;
+width: 250px;
+padding: 20px;
+border-radius: 10p ;              
+}
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
